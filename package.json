@@ -1,0 +1,11 @@
+{
+  "name": "lingo-island",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A multilingual 3D language-learning island. Static, self-contained and GitHub Pages ready.",
+  "scripts": {
+    "start": "node serve.mjs",
+    "test": "node tests.mjs"
+  }
+}
